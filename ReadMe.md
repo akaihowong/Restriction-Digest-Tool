@@ -60,4 +60,4 @@ Currently, users are only allowed to copy and paste AA sequences into a webform 
 ## Contact Information
 
 Feel free to contact me:
-Email - wongak626@gmail.com
+Email - akaihowong@gmail.com
